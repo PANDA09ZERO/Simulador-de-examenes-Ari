@@ -1,7 +1,7 @@
 /* ============================================================
    WORLD ENGLISH 2 · PRÁCTICA
    Mobile-first, optimizado para iPhone (safe areas, 100dvh,
-   targets táctiles ≥ 48px, sin zoom accidental) y modo claro.
+   targets táctiles ≥ 48px, sin zoom accidental) y modo oscuro.
    ============================================================ */
 
 :root {
@@ -34,6 +34,31 @@
     --safe-l: env(safe-area-inset-left, 0px);
     --safe-r: env(safe-area-inset-right, 0px);
     --maxw: 680px;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #0c1018;
+        --surface: #151b26;
+        --surface-2: #1d2433;
+        --border: #283042;
+        --text: #eef1f7;
+        --text-2: #b6bdcc;
+        --muted: #8590a5;
+        --primary: #8b85ff;
+        --primary-2: #a29dff;
+        --primary-soft: #25224a;
+        --on-primary: #0c1018;
+        --ok: #4ade80;
+        --ok-soft: #12301f;
+        --bad: #f87171;
+        --bad-soft: #3a1719;
+        --warn: #fbbf24;
+        --warn-soft: #3a2a0c;
+        --teal: #2dd4bf;
+        --teal-soft: #0f2f2c;
+        --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px rgba(0, 0, 0, .25);
+    }
 }
 
 *,
@@ -828,6 +853,14 @@ button:focus-visible,
 .option.dim {
     opacity: .55;
     box-shadow: none;
+}
+
+@media (prefers-color-scheme: dark) {
+
+    .option.correct .letter,
+    .option.wrong .letter {
+        color: #0c1018;
+    }
 }
 
 .feedback {
