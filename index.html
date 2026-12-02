@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>World English 2 · Práctica</title>
+    <meta name="description" content="Banco de preguntas de práctica para World English 2 (Third Edition).">
+
+    <!-- iPhone / iPad: instalable en pantalla de inicio -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="WE2 Quiz">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="theme-color" content="#f4f5f8" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0c1018" media="(prefers-color-scheme: dark)">
+    <meta name="color-scheme" content="light dark">
+
+    <link rel="icon" href="img/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <main id="app" class="app" aria-live="polite"></main>
+
+    <!-- Hoja inferior reutilizable (confirmaciones, mapa de preguntas) -->
+    <div id="sheet" class="sheet" hidden>
+        <div class="sheet-backdrop" data-close></div>
+        <div class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+            <div class="sheet-grabber" aria-hidden="true"></div>
+            <div id="sheetBody"></div>
+        </div>
+    </div>
+
+    <div id="toast" class="toast" role="status" hidden></div>
+
+    <script src="js/banco-ingles.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
